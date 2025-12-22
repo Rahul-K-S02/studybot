@@ -1,0 +1,30 @@
+{
+  "name": "chatbot",
+  "version": "2.0.0",
+  "description": "Intelligent Learning Assistant with Real-time Streaming",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "@cerebras/cerebras_cloud_sdk": "^1.59.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.22.1",
+    "openai": "^4.20.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "keywords": [
+    "ai",
+    "chatbot",
+    "learning",
+    "education",
+    "streaming"
+  ],
+  "author": "StudyAI Team",
+  "license": "MIT"
+}

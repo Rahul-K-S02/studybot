@@ -1,0 +1,14 @@
+pipeline {
+agent any
+stages {
+stage('Build Docker') {
+steps { sh 'docker build -t chatbot .' }
+}
+stage('Push Image') {
+steps { sh 'docker push chatbot' }
+}
+stage('Deploy to EKS') {
+steps { sh 'kubectl apply -f kubernetes/' }
+}
+}
+}
